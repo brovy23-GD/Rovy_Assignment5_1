@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700">
+  <rect width="1400" height="700" fill="#fbfbf7"/><rect x="18" y="18" width="1364" height="664" rx="18" fill="none" stroke="#1f2937" stroke-width="5"/>
+  <text x="55" y="75" font-family="Segoe Print, cursive" font-size="42" font-weight="700" fill="#111827">Sum of Digits — Modulo + Division</text>
+  <g font-family="Segoe Print, cursive" font-size="29" fill="#111827"><text x="70" y="145">Input: 1234</text><text x="70" y="200">lastDigit = number % 10</text><text x="70" y="250">number = number / 10</text></g>
+  <g font-family="Consolas, monospace" font-size="27">
+    <rect x="70" y="310" width="285" height="105" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/><text x="212" y="352" text-anchor="middle" fill="#1d4ed8">1234 % 10 = 4</text><text x="212" y="392" text-anchor="middle" fill="#1d4ed8">sum = 4</text>
+    <rect x="385" y="310" width="285" height="105" rx="12" fill="#ecfeff" stroke="#0891b2" stroke-width="3"/><text x="527" y="352" text-anchor="middle" fill="#0e7490">123 % 10 = 3</text><text x="527" y="392" text-anchor="middle" fill="#0e7490">sum = 7</text>
+    <rect x="700" y="310" width="285" height="105" rx="12" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/><text x="842" y="352" text-anchor="middle" fill="#6d28d9">12 % 10 = 2</text><text x="842" y="392" text-anchor="middle" fill="#6d28d9">sum = 9</text>
+    <rect x="1015" y="310" width="285" height="105" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="3"/><text x="1157" y="352" text-anchor="middle" fill="#047857">1 % 10 = 1</text><text x="1157" y="392" text-anchor="middle" fill="#047857">sum = 10</text>
+  </g>
+  <g font-family="Segoe Print, cursive" font-size="31"><text x="70" y="510" fill="#111827">Return 10</text><text x="70" y="580" fill="#7c3aed">Time O(d) • Space O(1)</text></g>
+</svg>
